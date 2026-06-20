@@ -13,8 +13,6 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...https://www.instagram.com/akash._.angadi or E-mail angadia928@gmail.com
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...Although i love computers and technology but i am very interested in hardware as well
---># 💫 About Me:
-Creating my own personal AI agent<br>Currently i am learning ML and basic LLM<br>I am looking to collaborate with someone whose knows agentic AI well<br>I am looking for someone who can help me in creating AI agent<br>Fun fact: Although i love computers and technology but i am very interested  in hardware as well
 
 
 ## 🌐 Socials:
