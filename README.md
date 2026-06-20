@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...https://www.instagram.com/akash._.angadi or E-mail angadia928@gmail.com
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...Although i love computers and technology but i am very interested in hardware as well
-
+-->#
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/gWTqyxGEv) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/akash._.angadi) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/akash-angadi-11263b232) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Akash09922786) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:angadia928@gmail.com) 
